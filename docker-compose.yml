@@ -1,0 +1,12 @@
+version: "3.9"
+services:
+  minicode:
+    build: .
+    ports:
+      - "3042:3042"
+    environment:
+      - DEEPSEEK_API_KEY=${DEEPSEEK_API_KEY:-}
+      - MINI_CODE_PORT=3042
+    volumes:
+      - ./mini-code-data:/root/.mini-code
+    restart: unless-stopped
