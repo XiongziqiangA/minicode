@@ -8,6 +8,8 @@ dist/
 .mini-code/sessions/
 .mini-code/settings.json
 mini-code-source/
+MiniCode-Project.zip
+MiniCode-*.html
 test-input.txt
 test-*.json
 fix-*.js
